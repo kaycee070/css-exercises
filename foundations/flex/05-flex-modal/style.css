@@ -1,6 +1,7 @@
-@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap");
 
-html, body {
+html,
+body {
   height: 100%;
 }
 
@@ -19,7 +20,8 @@ body {
   background: white;
   width: 480px;
   border-radius: 10px;
-  box-shadow: 2px 4px 16px rgba(0,0,0,.2);
+  box-shadow: 2px 4px 16px rgba(0, 0, 0, 0.2);
+  padding: 15px;
 }
 
 .icon {
@@ -66,4 +68,32 @@ button.cancel {
   background: white;
   border: 1px solid #ddd;
   color: royalblue;
+}
+
+.top {
+  display: flex;
+  height: 30px;
+}
+.header {
+  font-weight: 1000;
+  display: flex;
+  justify-content: space-between;
+  font-size: large;
+}
+
+.text {
+  padding-right: 15px;
+  margin-left: 55px;
+  padding-bottom: 15px;
+}
+.bottom {
+  padding-left: 50px;
+}
+.head {
+  display: flex;
+  justify-content: space-between;
+  flex-grow: 1;
+  padding-left: 15px;
+  align-items: center;
+  padding-bottom: 10px;
 }
